@@ -1,5 +1,5 @@
 # Quản trị vốn      
-Kazan Quản trị vốn Tuyệt đối thông qua 02 cơ chế:        
+Kazan Quản trị vốn một cách tuyệt đối thông qua 02 cơ chế:        
 By % (Risk): % tài khoản tùy thuộc vào mức độ chấp nhận rủi ro.        
 By $ (riskAmount): Số tiền chấp nhận mất tối đa cho chiến lược giao dịch này.        
 
