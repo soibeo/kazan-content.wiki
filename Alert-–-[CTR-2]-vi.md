@@ -32,9 +32,8 @@ Alert Touch có 02 chế độ: ONE_PER_LINE (cứ mỗi đường line chỉ th
 **minutesReAlert**: Mặc định là 15 (phút) nghĩa là cách nhau 15 phút nếu chạm line sẽ alert, tránh trường hợp khi thị trường sideway sẽ alert liên tục. Có thể tùy chỉnh mức thời gian này.(Số tối thiểu là 15 phút)   
 **pipFromLine**: Là số Pip được cài đặt để cách đường line bao nhiêu Pip sẽ Alert. Ví dụ khi cài đặt mặc định là 1.0 nghĩa là cách Line 1 pip sẽ Alert.
     
-
-
-
+**Ví dụ**: đối với Alert ONE_PER_LINE – 15 phút – 1 pip và trendline trên, khi giá cách trendline đã kẻ 1pip và với tần suất 15 phút một lần Kazan sẽ Alert cho chúng ta biết. Đây là cách để quản trị tối ưu và tránh các trường hợp chúng ta bị miss lệnh.
+Nhiệm vụ của ta: Phân tích và cài đặt sẵn, Kazan sẽ nhắc nhở chúng ta khi có tín hiệu gần đến
 
 
 
