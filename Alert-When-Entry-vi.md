@@ -10,6 +10,3 @@ Các tính năng này sẽ tương đương với lệnh “Push” và user tro
 **showGroupOnEntryMode**: Tính năng tự chụp ảnh màn hình vào lệnh và gửi vào Group tương ứng đã được chọn. 
 Tính năng này thích hợp để quản lí đội nhóm và học viên giao dịch.
 **AlertImageWithOrder**: Tính năng gửi hình ảnh nhưng với chế độ giấu khối lượng đã vào lệnh.
-
-
-
