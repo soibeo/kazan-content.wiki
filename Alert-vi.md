@@ -1,4 +1,4 @@
-# Alert – [CTR+2]
+# [CTR+2] Alert 
 Alert là tính năng thuận tiện đối với người dùng không có nhiều thời gian theo dõi chart đồ một cách liên tục như đi làm văn phòng      
 Để cài đặt lại việc alert phù hợp: Chuột phải – Exper Advisors – Properties hoặc phím tắt F7 
 ![config alert](https://i.imgur.com/4iHUVpk.png)    
