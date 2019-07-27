@@ -1,4 +1,4 @@
-# Đóng lệnh theo MA – [CTR+8]
+# [CTR+8] Đóng lệnh theo MA
 Đây là cách Kazan tối ưu hóa lợi nhuận bằng cách chốt lời theo đường MA động.      
 **Nguyên lí**: Khi giá đóng cửa qua đường MA được Set sẵn, Kazan sẽ tự động đóng lệnh. Đây là tính năng phù hợp để thả nổi Profit gồng lời hoặc không cài đặt Stoploss nhưng vẫn an toàn tài khoản hoặc lo ngại sợ quét Stoploss. 
 
