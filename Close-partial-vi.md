@@ -1,4 +1,4 @@
-# Đóng lệnh từng phần – [CTR+0]
+# [CTR+0] Đóng lệnh từng phần 
 
 Là tính năng đóng lệnh từng phần và có thể lựa chọn phần lệnh còn lại move về Stoploss. Tính năng này sẽ trực quan, dễ dàng và thuận tiện hơn nhiều trong khâu sử dụng so với cách chúng ta vẫn thường dùng trên nền tảng MT4.
 
