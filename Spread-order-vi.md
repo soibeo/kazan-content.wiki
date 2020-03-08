@@ -1,7 +1,7 @@
 # Cài đặt giãn spread      
 ![config alert](https://i.imgur.com/GbXyaBq.jpg)     
-**calculateSpread:** Khi bật tính năng này, với lệnh buy điểm entry sẽ được cộng thêm spread, với lệnh sell điểm stoploss sẽ được cộng thêm spread                    
-**spreadBuffer:** Nếu chưa thấy đủ bạn có thể cộng thêm một chút nữa. VD điền vào 1 nếu giãn ra thêm 1 lần spread nữa                   
+**calculateSpread:** Khi bật tính năng này, với lệnh buy điểm entry sẽ được cộng thêm spread, với lệnh sell điểm stoploss sẽ được cộng thêm spread. Tỉ lễ giãn cách dựa theo số spreadBuffer                     
+**spreadBuffer:** Nếu chưa thấy đủ bạn có thể cộng thêm một chút nữa. VD điền vào 2 nếu giãn ra gấp 2 lần spread                   
 **atrPercentageOnEntry:** Giãn cách giá entry dựa theo biên độ giao động trung bình của cặp và timeframe                 
 **atrPercentageOnStopLoss:** Giãn cách giá stoploss dựa theo biên độ giao động trung bình của cặp và timeframe                  
 
